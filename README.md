@@ -90,3 +90,7 @@ GitHub webhook -> Jenkins -> Maven test -> SonarQube -> Nexus -> Docker -> Trivy
 - **Prometheus** collects metrics.
 - **Grafana** provides dashboards and visualisation.
 - **Blackbox Exporter** monitors endpoint availability and health.
+
+### Project diagram
+
+![CI/CD project diagram](b531905c7eb302a197d9a92f499975ef884e56ea1acd5e94536a43e1e2f51c4c.jpg)
